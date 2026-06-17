@@ -1,0 +1,44 @@
+{
+  "bot_name": {
+    "description": "机器人名称",
+    "hint": "用于在消息中显示（如：今日运势功能）",
+    "type": "string",
+    "default": "Bot"
+  },
+  "enable_reply": {
+    "description": "引用回复",
+    "hint": "是否在多数指令回复中添加“引用消息”（Reply）。关闭可减少引用/提及效果。",
+    "type": "bool",
+    "default": true
+  },
+  "maimaidxtoken": {
+    "description": "查分器开发者 Token",
+    "hint": "用于访问查分器接口",
+    "type": "string",
+    "default": ""
+  },
+  "maimaidxaliaswhitelist": {
+    "description": "别名推送白名单",
+    "hint": "开启后仅向已执行「开启别名推送」的群发送别名广播；关闭则保持原逻辑（全群推送，排除黑名单）。",
+    "type": "bool",
+    "default": false
+  },
+  "card_count_only": {
+    "description": "仅监听卡数",
+    "hint": "开启后，非白名单群仅响应查卡（fyj/mj/机厅几人 等），其他功能（订阅/别名/添加机厅等）静默。私聊不受限。",
+    "type": "bool",
+    "default": false
+  },
+  "card_count_blacklist": {
+    "description": "卡数模式黑名单群号",
+    "hint": "仅监听卡数模式下，这些群仅响应查卡（fyj/mj/机厅几人 等）。多个群号用逗号分隔，如：123456,789012",
+    "type": "string",
+    "default": ""
+  },
+  "debug": {
+    "description": "调试模式",
+    "hint": "开启后会在 AstrBot 控制台输出插件调试日志。",
+    "type": "bool",
+    "default": false
+  }
+}
