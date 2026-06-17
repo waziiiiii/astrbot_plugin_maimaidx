@@ -5,6 +5,8 @@
 
 基于 [AstrBot](https://astrbot.app) 框架的街机音游 **舞萌DX** 查分插件
 
+仓库地址：[https://github.com/waziiiiii/astrbot_plugin_maimaidx](https://github.com/waziiiiii/astrbot_plugin_maimaidx)
+
 移植自 [maimaiDX](https://github.com/Yuri-YuzuChaN/maimaiDX) 项目（原基于 HoshinoBot/NoneBot）
 
 ## 功能特性
@@ -12,7 +14,7 @@
 - 🎵 查询歌曲信息、定数、BPM、曲师、谱师
 - 📊 查询玩家成绩、Best 50、牌子进度
 - 🎮 猜歌游戏功能
-- 🏪 机厅排卡功能
+- 🏪 机厅排卡功能（添加/查找/订阅/排卡人数，每日凌晨4点自动清零）
 - 🏷️ 别名管理和推送
 - 📈 定数表和完成表查询
 - 📋 排行榜查询
@@ -22,12 +24,12 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/ZhiheZier/astrbot_plugin_maimaidx.git
+git clone https://github.com/waziiiiii/astrbot_plugin_maimaidx.git
 ```
 
 ### 2. 下载静态资源
 
-下载静态资源文件，解压后将 `static` 文件夹复制到插件根目录并覆盖（除了config.json）。
+下载静态资源文件，解压后将 `static` 文件夹复制到插件根目录并覆盖（除了 `config.json`）。
 
 - [Cloudreve私人云盘](https://cloud.yuzuchan.moe/f/nXt6/Resource.7z)
 - [onedrive](https://yuzuai-my.sharepoint.com/:u:/g/personal/yuzu_yuzuchan_moe/IQDRlCkUqPlaR409p6Gv_RK6AZ-dJaBtbgZoJMvFI4IJiYw?e=eu5f2h)
@@ -64,7 +66,7 @@ apt install fonts-wqy-microhei
 在 AstrBot 的插件配置界面中，可以配置以下选项：
 
 - `bot_name`: 机器人名称，用于在消息中显示（如：今日运势功能），默认为 "Bot"
-- `enable_reply`: 是否在多数指令回复中添加“引用消息”（Reply），默认为开启
+- `enable_reply`: 是否在多数指令回复中添加"引用消息"（Reply），默认为开启
 - `maimaidxtoken`: 查分器开发者 token（建议配置；目前牌子进度等功能需要 token）
 - `maimaidxaliaswhitelist`: 别名推送是否采用白名单（默认关闭）。开启后仅向已执行「开启别名推送」的群广播，可避免多群刷屏；关闭时为「全群推送 + disable 黑名单」
 
@@ -121,12 +123,16 @@ apt install fonts-wqy-microhei
 - `猜歌提示` - 获取提示
 - `猜歌重置` - 重置游戏
 
-### 机厅功能
+### 机厅排卡
 - `帮助maimaiDX排卡` - 查看机厅帮助
 - `添加机厅 <店名> <地址> <id>` - 添加机厅
+- `删除机厅 <店名|id>` - 删除机厅
 - `查找机厅 <关键词>` - 查找机厅
 - `订阅机厅 <店名>` - 订阅机厅
-- `机厅几人` - 查看已订阅机厅排卡人数
+- `机厅几人` / `jtj` / `j` - 查看已订阅机厅排卡人数
+- `<机厅名>几` / `<机厅名>几人` - 查看指定机厅排卡人数
+- `<机厅名>+<人数>` - 更新机厅排卡人数
+- 每日凌晨4点自动清零所有机厅排卡人数
 
 ### 别名管理
 - `添加别名 <歌曲id> <别名>` - 添加别名
@@ -170,4 +176,4 @@ MIT License
 
 ## 支持
 
-如有问题，请提交 Issue 或查看 [AstrBot 帮助文档](https://astrbot.app)
+如有问题，请提交 [Issue](https://github.com/waziiiiii/astrbot_plugin_maimaidx/issues) 或查看 [AstrBot 帮助文档](https://astrbot.app)
